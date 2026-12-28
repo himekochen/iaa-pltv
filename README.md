@@ -121,6 +121,12 @@ install_date,channel,country,platform,installs,spend,age,active_users,ad_revenue
 - **选方法和报误差用的是同一批历史**，实际误差可能比显示的略大。
 - **和 iaa-dau 的 LTV 会不一样**：那边是渠道的历史平均，这里会按最近这批用户的早期留存或收入调整。判断最近这批量值不值，优先看这里。
 
+## 配套工具
+
+- 预测 DAU，算每天要买多少新增、花多少钱：[iaa-dau](https://github.com/himekochen/iaa-dau)
+- 想多放广告，又怕留存掉太多：[iaa-ad-tradeoff](https://github.com/himekochen/iaa-ad-tradeoff)
+- 广告收入突然涨跌，想知道是哪里变了：[iaa-rev-diag](https://github.com/himekochen/iaa-rev-diag)
+
 ## 测试
 
 ```bash
